@@ -16,10 +16,8 @@
     <Folder Include="Features\Budgets\" />
     <Folder Include="Features\Reports\" />
     <Folder Include="Features\Transactions\" />
-    <Folder Include="Features\Accounts\" />
     <Folder Include="Features\Auth\" />
     <Folder Include="Common\Exceptions\" />
-    <Folder Include="Common\Behaviors\" />
   </ItemGroup>
 
   <PropertyGroup>
